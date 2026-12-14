@@ -1,4 +1,10 @@
+ipykernel
 langchain
-langchain_community
-langchain-groq
+langgraph
+langsmith
+faiss-cpu
+streamlit
 python-dotenv
+langchain-groq
+langchain_community
+langchain-text-splitters

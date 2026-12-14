@@ -7,4 +7,6 @@ streamlit
 python-dotenv
 langchain-groq
 langchain_community
+langchain-huggingface 
+sentence-transformers
 langchain-text-splitters

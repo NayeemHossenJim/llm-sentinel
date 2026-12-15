@@ -5,8 +5,10 @@ langsmith
 faiss-cpu
 streamlit
 python-dotenv
+logfire[httpx]
 langchain-groq
 langchain_community
 langchain-huggingface 
 sentence-transformers
+logfire[system-metrics]
 langchain-text-splitters

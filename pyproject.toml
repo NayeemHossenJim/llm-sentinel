@@ -20,6 +20,7 @@ dependencies = [
     "langsmith>=0.16.12",
     "logfire[httpx,system-metrics]>=6.2.0",
     "nemoguardrails>=0.25.0",
+    "nest-asyncio>=1.6.0",
     "python-dotenv>=1.2.4",
     "sentence-transformers>=6.3.0",
     "streamlit>=1.68.0",

@@ -5,6 +5,7 @@ langsmith
 faiss-cpu
 streamlit
 fastembed
+nest-asyncio
 python-dotenv
 logfire[httpx]
 nemoguardrails

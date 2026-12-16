@@ -1462,6 +1462,7 @@ dependencies = [
     { name = "langsmith" },
     { name = "logfire", extra = ["httpx", "system-metrics"] },
     { name = "nemoguardrails" },
+    { name = "nest-asyncio" },
     { name = "python-dotenv" },
     { name = "sentence-transformers" },
     { name = "streamlit" },
@@ -1481,6 +1482,7 @@ requires-dist = [
     { name = "langsmith", specifier = ">=0.16.12" },
     { name = "logfire", extras = ["httpx", "system-metrics"], specifier = ">=6.2.0" },
     { name = "nemoguardrails", specifier = ">=0.25.0" },
+    { name = "nest-asyncio", specifier = ">=1.6.0" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
     { name = "sentence-transformers", specifier = ">=6.3.0" },
     { name = "streamlit", specifier = ">=1.68.0" },
@@ -2108,6 +2110,15 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/2c/24/ca3120a6ff7eeebb1ae6e88bf33868019a567501e7efa9dec93875f1b0d7/nemoguardrails-0.25.0.tar.gz", hash = "sha256:2d22dc2ba43df5ea42bb605ed663ce0fa1a1e57df169c7e683556d72021775ab", size = 1107280, upload-time = "2026-11-19T09:34:34.753Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/24/97/70114a5c3e8a0431c3c7c0047727703a9b4d40f4d5c71ea50ea2321e1e9f/nemoguardrails-0.25.0-py3-none-any.whl", hash = "sha256:a138e8770d2d8889d4c0c0d989dc9801a3687e285924f5fa6a4ff0c8c8b6100e", size = 1576055, upload-time = "2026-11-19T09:34:32.904Z" },
+]
+
+[[package]]
+name = "nest-asyncio"
+version = "1.6.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/83/f8/51569ac65d696c8ecbee95938f89d4abf00f47d58d48f6fbabfe8f0baefe/nest_asyncio-1.6.0.tar.gz", hash = "sha256:6f172d5449aca15afd6c646851f4e31e02c598d553a667e38cafa997cfec55fe", size = 7418, upload-time = "2024-01-21T14:25:19.227Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a0/c4/c2971a3ba4c6103a3d10c4b0f24f461ddc027f0f09763220cf35ca1401b3/nest_asyncio-1.6.0-py3-none-any.whl", hash = "sha256:87af6efd6b5e897c81050477ef65c62e2b2f35d51703cae01aff2905b1852e1c", size = 5195, upload-time = "2024-01-21T14:25:17.223Z" },
 ]
 
 [[package]]

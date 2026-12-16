@@ -4,7 +4,14 @@ langgraph
 langsmith
 faiss-cpu
 streamlit
+fastembed
+nest-asyncio
 python-dotenv
+logfire[httpx]
+nemoguardrails
 langchain-groq
 langchain_community
+langchain-huggingface 
+sentence-transformers
+logfire[system-metrics]
 langchain-text-splitters

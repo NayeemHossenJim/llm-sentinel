@@ -4,8 +4,10 @@ langgraph
 langsmith
 faiss-cpu
 streamlit
+fastembed
 python-dotenv
 logfire[httpx]
+nemoguardrails
 langchain-groq
 langchain_community
 langchain-huggingface 
